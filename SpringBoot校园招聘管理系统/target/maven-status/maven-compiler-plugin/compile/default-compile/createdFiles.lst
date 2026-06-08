@@ -1,0 +1,7 @@
+com\example\recruitment\controller\UserProfileController$UpdateProfileRequest.class
+com\example\recruitment\controller\AdminUserController$CreateUserRequest.class
+com\example\recruitment\service\JobFairService.class
+com\example\recruitment\controller\JobFairController.class
+com\example\recruitment\entity\JobFair.class
+com\example\recruitment\mapper\JobFairMapper.class
+com\example\recruitment\service\impl\JobFairServiceImpl.class

@@ -1,0 +1,111 @@
+:root {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB',
+    'Microsoft YaHei', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  /* Boss直聘配色 */
+  --boss-primary: #FE9156; /* 主色调：橙红色 */
+  --boss-primary-dark: #FF6B35; /* 深橙红色 */
+  --boss-primary-light: #FFB388; /* 浅橙红色 */
+  --boss-secondary: #F5F5F5; /* 辅助背景色 */
+  --boss-text-primary: #2C3E50; /* 主要文字颜色 */
+  --boss-text-secondary: #7F8C8D; /* 次要文字颜色 */
+  --boss-border: #E8E8E8; /* 边框颜色 */
+  --boss-success: #4CAF50;
+  --boss-warning: #FF9800;
+  --boss-danger: #F44336;
+  --boss-card-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  --boss-card-hover-shadow: 0 4px 16px rgba(254, 145, 86, 0.15);
+
+  color-scheme: light;
+  color: var(--boss-text-primary);
+  background-color: #FAFAFA;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background-color: #FAFAFA;
+  color: var(--boss-text-primary);
+}
+
+a {
+  font-weight: 500;
+  color: var(--boss-primary);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+a:hover {
+  color: var(--boss-primary-dark);
+}
+
+#app {
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* Boss直聘风格按钮 */
+.btn-boss-primary {
+  background: linear-gradient(135deg, var(--boss-primary) 0%, var(--boss-primary-dark) 100%);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 24px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s;
+  box-shadow: 0 2px 8px rgba(254, 145, 86, 0.3);
+}
+
+.btn-boss-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(254, 145, 86, 0.4);
+}
+
+/* Boss直聘风格卡片 */
+.boss-card {
+  background: white;
+  border-radius: 8px;
+  box-shadow: var(--boss-card-shadow);
+  transition: all 0.3s;
+  border: 1px solid var(--boss-border);
+}
+
+.boss-card:hover {
+  box-shadow: var(--boss-card-hover-shadow);
+  transform: translateY(-2px);
+}
+
+/* 全局滚动条样式 */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F5F5F5;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #D0D0D0;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--boss-primary-light);
+}

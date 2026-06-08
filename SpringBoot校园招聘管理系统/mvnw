@@ -1,0 +1,13 @@
+#!/usr/bin/env sh
+set -e
+
+BASE_DIR="$(cd "$(dirname "$0")" && pwd)"
+MAVEN_CMD="$BASE_DIR/.maven/apache-maven-3.9.14/bin/mvn"
+
+if [ ! -x "$MAVEN_CMD" ]; then
+  echo "[ERROR] Maven not found at $MAVEN_CMD"
+  echo "Please re-run project setup to download local Maven."
+  exit 1
+fi
+
+exec "$MAVEN_CMD" "$@"

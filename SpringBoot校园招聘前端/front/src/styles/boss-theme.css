@@ -1,0 +1,118 @@
+/* Boss直聘主题样式 - 覆盖Element Plus默认样式 */
+
+/* 主按钮颜色 */
+.el-button--primary {
+  background: linear-gradient(135deg, #FE9156 0%, #FF6B35 100%);
+  border: none;
+  border-radius: 6px;
+  transition: all 0.3s;
+}
+
+.el-button--primary:hover {
+  background: linear-gradient(135deg, #FF6B35 0%, #FE9156 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(254, 145, 86, 0.4);
+}
+
+.el-button--primary:active {
+  transform: translateY(0);
+}
+
+/* 链接颜色 */
+.el-link {
+  color: #FE9156;
+}
+
+.el-link:hover {
+  color: #FF6B35;
+}
+
+/* 标签颜色 */
+.el-tag {
+  border-radius: 4px;
+}
+
+/* 卡片样式 */
+.el-card {
+  border-radius: 8px;
+  border: 1px solid #E8E8E8;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.el-card__header {
+  border-bottom: 1px solid #F0F0F0;
+  padding: 16px 20px;
+  background: #FAFAFA;
+}
+
+/* 输入框聚焦颜色 */
+.el-input__wrapper.is-focus {
+  box-shadow: 0 0 0 1px #FE9156 inset;
+}
+
+.el-textarea__inner:focus {
+  border-color: #FE9156;
+}
+
+/* 选择器聚焦颜色 */
+.el-select .el-input.is-focus .el-input__wrapper {
+  box-shadow: 0 0 0 1px #FE9156 inset;
+}
+
+/* 日期选择器 */
+.el-date-editor.is-active {
+  border-color: #FE9156;
+}
+
+/* 菜单激活项 */
+.el-menu-item.is-active {
+  background: linear-gradient(135deg, #FE9156 0%, #FF6B35 100%);
+  color: white;
+}
+
+/* 分页器 */
+.el-pagination button.is-active {
+  background: #FE9156;
+  border-color: #FE9156;
+  color: white;
+}
+
+.el-pagination .btn-next:hover,
+.el-pagination .btn-prev:hover {
+  color: #FE9156;
+}
+
+/* 表格 */
+.el-table__header th {
+  background-color: #FAFAFA;
+  color: #2C3E50;
+  font-weight: 600;
+}
+
+.el-table--striped .el-table__body tr.el-table__row--striped td {
+  background-color: #FAFAFA;
+}
+
+/* 对话框 */
+.el-dialog__header {
+  border-bottom: 1px solid #E8E8E8;
+  padding: 20px 20px 16px;
+}
+
+.el-dialog__title {
+  color: #2C3E50;
+  font-weight: 600;
+}
+
+/* 上传组件 */
+.el-upload-dragger:hover {
+  border-color: #FE9156;
+}
+
+.el-upload-dragger .el-icon {
+  color: #FE9156;
+}
+
+
+
+
